@@ -35,17 +35,6 @@ their attendance automatically.
 - Automatic Attendance
 - Attendance Reports
 
-## Group Members
-
-1. Name: [Member 1]
-   Roll Number: [Roll Number]
-
-2. Name: [Member 2]
-   Roll Number: [Roll Number]
-
-3. Name: [Member 3]
-   Roll Number: [Roll Number]
-
 ## Project Status
 
 Currently under development.
